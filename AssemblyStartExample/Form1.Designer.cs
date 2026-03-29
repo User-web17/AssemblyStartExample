@@ -37,6 +37,9 @@
             btnStart = new Button();
             btnEnd = new Button();
             btnAdd = new Button();
+            txtName = new TextBox();
+            txtPath = new TextBox();
+            txtProcessName = new TextBox();
             ((System.ComponentModel.ISupportInitialize)dgvPrograms).BeginInit();
             groupBox1.SuspendLayout();
             SuspendLayout();
@@ -44,7 +47,7 @@
             // dgvPrograms
             // 
             dgvPrograms.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvPrograms.Location = new Point(77, 59);
+            dgvPrograms.Location = new Point(21, 59);
             dgvPrograms.Name = "dgvPrograms";
             dgvPrograms.RowHeadersWidth = 51;
             dgvPrograms.Size = new Size(302, 263);
@@ -57,7 +60,7 @@
             groupBox1.Controls.Add(lblCount);
             groupBox1.Controls.Add(lblPath);
             groupBox1.Controls.Add(lblName);
-            groupBox1.Location = new Point(400, 59);
+            groupBox1.Location = new Point(341, 59);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(255, 218);
             groupBox1.TabIndex = 1;
@@ -104,9 +107,9 @@
             // 
             // btnStart
             // 
-            btnStart.Location = new Point(400, 283);
+            btnStart.Location = new Point(356, 283);
             btnStart.Name = "btnStart";
-            btnStart.Size = new Size(83, 29);
+            btnStart.Size = new Size(118, 29);
             btnStart.TabIndex = 2;
             btnStart.Text = "Start";
             btnStart.UseVisualStyleBackColor = true;
@@ -114,9 +117,9 @@
             // 
             // btnEnd
             // 
-            btnEnd.Location = new Point(579, 283);
+            btnEnd.Location = new Point(480, 283);
             btnEnd.Name = "btnEnd";
-            btnEnd.Size = new Size(76, 29);
+            btnEnd.Size = new Size(107, 29);
             btnEnd.TabIndex = 3;
             btnEnd.Text = "End";
             btnEnd.UseVisualStyleBackColor = true;
@@ -124,7 +127,7 @@
             // 
             // btnAdd
             // 
-            btnAdd.Location = new Point(489, 283);
+            btnAdd.Location = new Point(645, 220);
             btnAdd.Name = "btnAdd";
             btnAdd.Size = new Size(84, 29);
             btnAdd.TabIndex = 4;
@@ -132,11 +135,35 @@
             btnAdd.UseVisualStyleBackColor = true;
             btnAdd.Click += btnAdd_Click;
             // 
+            // txtName
+            // 
+            txtName.Location = new Point(625, 74);
+            txtName.Name = "txtName";
+            txtName.Size = new Size(125, 27);
+            txtName.TabIndex = 5;
+            // 
+            // txtPath
+            // 
+            txtPath.Location = new Point(625, 126);
+            txtPath.Name = "txtPath";
+            txtPath.Size = new Size(125, 27);
+            txtPath.TabIndex = 6;
+            // 
+            // txtProcessName
+            // 
+            txtProcessName.Location = new Point(625, 174);
+            txtProcessName.Name = "txtProcessName";
+            txtProcessName.Size = new Size(125, 27);
+            txtProcessName.TabIndex = 7;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(txtProcessName);
+            Controls.Add(txtPath);
+            Controls.Add(txtName);
             Controls.Add(btnAdd);
             Controls.Add(btnEnd);
             Controls.Add(btnStart);
@@ -148,6 +175,7 @@
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
@@ -161,5 +189,8 @@
         private Button btnStart;
         private Button btnEnd;
         private Button btnAdd;
+        private TextBox txtName;
+        private TextBox txtPath;
+        private TextBox txtProcessName;
     }
 }
